@@ -1,0 +1,3 @@
+﻿  Rogov_pr31_12prakt.cpp
+C:\Users\Drun\source\repos\Rogov_pr31_12prakt\Rogov_pr31_12prakt.cpp(8,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Rogov_pr31_12prakt.vcxproj -> C:\Users\Drun\source\repos\Rogov_pr31_12prakt\x64\Debug\Rogov_pr31_12prakt.exe
